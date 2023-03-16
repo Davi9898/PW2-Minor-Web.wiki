@@ -1,1 +1,1 @@
-a
+Deze dag ben ik bezig geweest met het verkrijgen van een hover state over mijn images zodat de corresponderende informatie van de repository zichtbaar wordt. Dit is uiteindelijk niet gelukt. Ook wilde ik een image toevoegen. Nu heb ik een Github image toegevoegd die er wel een beetje basaal uitziet. Ook heb ik de heading van de pagina veranderd met een repeating background gradient.
