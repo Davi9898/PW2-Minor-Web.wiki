@@ -1,1 +1,1 @@
-a
+Op dag 4 ben ik bezig geweest met het responsive maken van m'n website en het toevoegen van een modal die uitschuift wanneer de gebruiker op Werk drukt. 
