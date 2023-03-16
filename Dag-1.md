@@ -1,1 +1,1 @@
-Op dag 1
+Op dag 1 ben ik bezig geweest met het maken van de layout en heb ik hier schetsen van gemaakt. Hierdoor kon ik beginnen met het maken van de layout van het design met HTML en CSS. Ook ben ik bezig geweest met het werkend krijgen van de Github API. En hoe ga ik dit gebruiken? Ik heb uiteindelijk gekozen om een plaatje weer te geven en vervolgens hierbij de description en title en commmits weer te geven. Ook moet er een modal zijn die uitschuift met meer list items.
