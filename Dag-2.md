@@ -1,1 +1,1 @@
-Op Dag 2 
+Op dag 2 ben ik bezig geweest met het beslissen welke kleuren ik ga gebruiken. Ik heb gekozen voor een groene kleur omdat dat mijn favoriete kleur is. Deze kleur wil ik subtiel terug laten komen in mijn website. Ik heb deze dag een animatie toegevoegd waarin 3 zinnen achter op het scherm door middel van een interval continu door blijven schuiven. 
