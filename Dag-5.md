@@ -1,0 +1,1 @@
+Op dag 5 heb ik de router toegevoegd en nog wat extra responsiveness functionaliteiten.
